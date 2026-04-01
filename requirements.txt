@@ -1,0 +1,44 @@
+# Core Web Scraping & Automation
+selenium==4.15.2
+requests==2.31.0
+
+# Data Processing & Analysis
+numpy>=2.1.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+
+# Web Framework
+flask==3.0.0
+flask-cors==4.0.0
+
+# Database
+sqlalchemy==2.0.23
+
+# Configuration Management
+python-dotenv==1.0.0
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+
+# Logging & Monitoring
+python-json-logger==2.0.7
+
+# Scheduling (Optional)
+APScheduler==3.10.4
+
+# Email Notifications (Optional)
+python-dotenv==1.0.0
+
+# Production Server (Optional)
+#gunicorn==21.2.0
+#gevent==23.9.1
+
+# Code Quality
+black==23.12.0
+flake8==6.1.0
+pylint==3.0.2
+
+# Documentation
+sphinx==7.2.6

@@ -1,0 +1,55 @@
+2026-03-30 21:30:05,025 - smart_price_tracker_project - INFO - Database initialized at price_tracker.db
+2026-03-30 21:30:05,050 - smart_price_tracker_project - INFO - Product added: MacBook Pro 14-inch
+2026-03-30 21:30:05,050 - smart_price_tracker_project - INFO - Started tracking: MacBook Pro 14-inch (ID: 1)
+2026-03-30 21:30:05,070 - smart_price_tracker_project - INFO - Product added: Samsung Galaxy S24 Ultra
+2026-03-30 21:30:05,070 - smart_price_tracker_project - INFO - Started tracking: Samsung Galaxy S24 Ultra (ID: 2)
+2026-03-30 21:30:05,087 - smart_price_tracker_project - INFO - Product added: iPad Air
+2026-03-30 21:30:05,088 - smart_price_tracker_project - INFO - Started tracking: iPad Air (ID: 3)
+2026-03-30 21:32:04,907 - smart_price_tracker_project - INFO - Database initialized at price_tracker.db
+2026-03-30 21:32:05,169 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.6:5000
+2026-03-30 21:32:05,170 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-30 21:32:05,184 - werkzeug - INFO -  * Restarting with stat
+2026-03-30 21:32:07,215 - smart_price_tracker_project - INFO - Database initialized at price_tracker.db
+2026-03-30 21:32:07,236 - werkzeug - WARNING -  * Debugger is active!
+2026-03-30 21:32:07,239 - werkzeug - INFO -  * Debugger PIN: 542-650-001
+2026-03-31 20:26:44,641 - __main__ - INFO - GET /api/v1/health
+2026-03-31 20:26:44,708 - __main__ - INFO - Response: 200
+2026-03-31 20:26:44,714 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2026 20:26:44] "GET /api/v1/health HTTP/1.1" 200 -
+2026-03-31 20:26:44,759 - __main__ - INFO - GET /favicon.ico
+2026-03-31 20:26:44,760 - __main__ - INFO - Response: 404
+2026-03-31 20:26:44,761 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2026 20:26:44] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-31 20:28:26,874 - __main__ - INFO - GET /api/v1/products
+2026-03-31 20:28:26,875 - __main__ - INFO - Response: 401
+2026-03-31 20:28:26,876 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2026 20:28:26] "[31m[1mGET /api/v1/products HTTP/1.1[0m" 401 -
+2026-03-31 20:34:49,760 - smart_price_tracker_project - INFO - Database initialized at price_tracker.db
+2026-03-31 20:34:49,894 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.6:5000
+2026-03-31 20:34:49,895 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-31 20:34:49,898 - werkzeug - INFO -  * Restarting with stat
+2026-03-31 20:34:51,855 - smart_price_tracker_project - INFO - Database initialized at price_tracker.db
+2026-03-31 20:34:51,880 - werkzeug - WARNING -  * Debugger is active!
+2026-03-31 20:34:51,914 - werkzeug - INFO -  * Debugger PIN: 542-650-001
+2026-03-31 20:35:06,422 - __main__ - INFO - GET /api/v1/products
+2026-03-31 20:35:06,423 - __main__ - INFO - Response: 401
+2026-03-31 20:35:06,425 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2026 20:35:06] "[31m[1mGET /api/v1/products HTTP/1.1[0m" 401 -
+2026-03-31 20:37:14,451 - __main__ - INFO - GET /api/v1/products
+2026-03-31 20:37:14,452 - __main__ - INFO - Response: 200
+2026-03-31 20:37:14,452 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2026 20:37:14] "GET /api/v1/products HTTP/1.1" 200 -
+2026-03-31 20:38:25,425 - __main__ - INFO - POST /api/v1/products
+2026-03-31 20:38:25,426 - __main__ - INFO - Response: 400
+2026-03-31 20:38:25,427 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2026 20:38:25] "[31m[1mPOST /api/v1/products HTTP/1.1[0m" 400 -
+2026-03-31 20:39:20,747 - __main__ - INFO - POST /api/v1/products
+2026-03-31 20:39:21,157 - smart_price_tracker_project - INFO - Product added: iPhone 15
+2026-03-31 20:39:21,158 - __main__ - INFO - Response: 201
+2026-03-31 20:39:21,159 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2026 20:39:21] "[35m[1mPOST /api/v1/products HTTP/1.1[0m" 201 -
+2026-03-31 20:39:56,785 - __main__ - INFO - GET /api/v1/products
+2026-03-31 20:39:56,788 - __main__ - INFO - Response: 200
+2026-03-31 20:39:56,789 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2026 20:39:56] "GET /api/v1/products HTTP/1.1" 200 -
+2026-03-31 20:40:23,769 - __main__ - INFO - GET /api/v1/products/1/prediction
+2026-03-31 20:40:24,129 - __main__ - INFO - Response: 200
+2026-03-31 20:40:24,130 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2026 20:40:24] "GET /api/v1/products/1/prediction HTTP/1.1" 200 -
